@@ -15,14 +15,6 @@ A sleek, responsive, and lightweight web application built to simplify financial
 - 📋 **One-Click Copy to Clipboard:** Integrated `Clipboard API` allowing users to quickly copy calculated results.
 - 🎨 **Modern Glassmorphism UI:** Clean, responsive design crafted with HTML5 and CSS3.
 - ⚡ **Lightweight & Fast:** Pure vanilla JavaScript with zero external dependencies.
-
----
-
-## 🚀 Live Demo
-
-You can try the live application here:  
-👉 **[Live Demo Link](https://your-github-username.github.io/discount-tax-calculator)** *(Replace with your actual link)*
-
 ---
 
 ## 🛠️ Built With
